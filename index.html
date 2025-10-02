@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversión de Expresiones</title>
+</head>
+<body>
+  <h2>Conversión de Expresiones</h2>
+
+  <input type="text" id="expresion" placeholder="Ejemplo: ( 3 + 4 ) * 2">
+  <button onclick="procesar()">Procesar</button>
+
+  <h3>Resultados</h3>
+  <p>Infijo: <span id="infijo"></span></p>
+  <p>Postfijo: <span id="postfijo"></span></p>
+  <p>Prefijo: <span id="prefijo"></span></p>
+  <p>Resultado Postfijo: <span id="resPostfijo"></span></p>
+  <p>Resultado Prefijo: <span id="resPrefijo"></span></p>
+
+  <h3>Tiempos de Ejecución (ms)</h3>
+  <p>Postfijo: <span id="tiempoPost"></span></p>
+  <p>Prefijo: <span id="tiempoPre"></span></p>
+  <p>Evaluación Postfijo: <span id="tiempoEvalPost"></span></p>
+  <p>Evaluación Prefijo: <span id="tiempoEvalPre"></span></p>
+
+  <h3>Contador</h3>
+  <p>Se ha ejecutado: <span id="contador"></span> veces</p>
+
+  <!-- Solo carga el bundle generado por webpack-dev-server -->
+  <script src="bundle.js"></script>
+</body>
+</html>
